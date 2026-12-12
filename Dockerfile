@@ -1,4 +1,4 @@
-FROM maven:3.10.2-amazoncorretto-25@sha256:b08903fd92b385dc92ba63039656d01566d0ca42994c3f34e47cb0ae2edcb1cb as build
+FROM maven:3.10.2-amazoncorretto-25@sha256:4c7d431f4238b983256ac40897fd6466fefa7834a64bbe6b86b5dff3a3d84e41 as build
 
 WORKDIR /build
 
